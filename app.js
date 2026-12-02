@@ -460,6 +460,24 @@ function initResumePage() {
   }, 200);
 }
 
+function initThemeToggle() {
+  const THEME_KEY = 'portfolioTheme';
+  const root = document.documentElement;
+  const saved = localStorage.getItem(THEME_KEY);
+  const initial = saved === 'light' || saved === 'dark' ? saved : 'dark';
+  root.setAttribute('data-theme', initial);
+
+  const btn = document.getElementById('themeToggle');
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    const next = current === 'light' ? 'dark' : 'light';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem(THEME_KEY, next);
+    showToast(`Switched to ${next === 'light' ? 'Light' : 'Dark'} mode`);
+  });
+}
+
 function initContactPage() {
   const copyBtn = document.getElementById('copyEmailBtn');
   if (copyBtn) {
@@ -489,9 +507,12 @@ function initContactPage() {
   if (contactForm) {
     const statusLoading = document.getElementById('formStatusLoading');
     const statusSuccess = document.getElementById('formStatusSuccess');
+    const statusError = document.getElementById('formStatusError');
+    const successText = document.getElementById('formSuccessText');
+    const errorText = document.getElementById('formErrorText');
     const submitBtn = document.getElementById('formSubmitBtn');
 
-    contactForm.addEventListener('submit', e => {
+    contactForm.addEventListener('submit', async e => {
       e.preventDefault();
       const name = document.getElementById('formName')?.value.trim() || '';
       const email = document.getElementById('formEmail')?.value.trim() || '';
@@ -499,31 +520,49 @@ function initContactPage() {
       const message = document.getElementById('formMessage')?.value.trim() || '';
 
       statusSuccess.style.display = 'none';
+      if (statusError) statusError.style.display = 'none';
       statusLoading.style.display = 'flex';
       submitBtn.disabled = true;
       submitBtn.style.opacity = '0.6';
 
-      setTimeout(() => {
-        statusLoading.style.display = 'none';
-        statusSuccess.style.display = 'flex';
-        submitBtn.disabled = false;
-        submitBtn.style.opacity = '1';
+      try {
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, subject, message }),
+        });
+        const data = await response.json().catch(() => ({}));
 
-        const mailtoLink = document.getElementById('mailtoFallbackLink');
-        if (mailtoLink) {
-          const body = `From: ${name} (${email})\n\n${message}`;
-          mailtoLink.href = `mailto:${PUBLIC_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        if (!response.ok || !data.ok) {
+          throw new Error(data.error || 'Failed to send message.');
         }
 
+        statusLoading.style.display = 'none';
+        if (successText) {
+          const storeLabel = Array.isArray(data.storedIn) ? data.storedIn.join(', ') : 'server';
+          successText.textContent = `Message saved (${storeLabel} · ref ${data.id.slice(0, 8)}). Thank you for reaching out!`;
+        }
+        statusSuccess.style.display = 'flex';
         contactForm.reset();
         chips.forEach(c => c.classList.remove('active'));
-        showToast('Message ready — you can also send directly via email');
-      }, 650);
+        showToast('Message sent successfully');
+      } catch (err) {
+        statusLoading.style.display = 'none';
+        if (errorText) {
+          errorText.textContent = `${err.message} You can also email ${PUBLIC_EMAIL} directly.`;
+        }
+        if (statusError) statusError.style.display = 'flex';
+        showToast('Unable to reach backend — check details or email directly');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.style.opacity = '1';
+      }
     });
   }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  initThemeToggle();
   initHeaderAndNav();
   initScrollReveal();
   initHeroInteractions();

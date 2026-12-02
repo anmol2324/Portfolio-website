@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4569 >>
+stream
+0.060 0.090 0.160 rg
+BT /F2 22 Tf 50 785 Td (ANMOL KAPIL) Tj ET
+0.030 0.570 0.700 rg
+BT /F2 10.5 Tf 50 767 Td (B.Tech CSE Student \(3rd Year\)  |  Aspiring Full-Stack Developer & AI Engineer) Tj ET
+0.350 0.420 0.520 rg
+BT /F1 9.2 Tf 50 751 Td (Jalandhar, Punjab, India  |  anmolkapil438@gmail.com  |  github.com/anmol2324) Tj ET
+0.350 0.420 0.520 rg
+BT /F1 9.2 Tf 50 738 Td (LinkedIn: linkedin.com/in/anmol-kapil-b14a24374  |  X: x.com/lazyy_anmol) Tj ET
+1.4 w 0.430 0.160 0.850 RG 50 728 m 545 728 l S
+0.430 0.160 0.850 rg
+BT /F2 10.5 Tf 50 710 Td (PROFILE SUMMARY) Tj ET
+0.9 w 0.820 0.850 0.900 RG 50 704 m 545 704 l S
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 50 688 Td (3rd-year B.Tech Computer Science & Engineering undergraduate at I.K. Gujral Punjab Technical) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 50 674 Td (University with core foundations in C++, Python, HTML, and CSS. Completed a 4-week virtual) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 50 660 Td (Web Development internship at Pinnacle Labs and actively leverage AI-assisted workflows) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 50 646 Td (\(ChatGPT & Claude\) to design and deploy web applications.) Tj ET
+0.430 0.160 0.850 rg
+BT /F2 10.5 Tf 50 614 Td (EDUCATION) Tj ET
+0.9 w 0.820 0.850 0.900 RG 50 608 m 545 608 l S
+0.060 0.090 0.160 rg
+BT /F2 10.5 Tf 50 592 Td (Bachelor of Technology \(B.Tech\) - Computer Science & Engineering) Tj ET
+0.030 0.570 0.700 rg
+BT /F2 9.5 Tf 440 592 Td (3rd Year \(Ongoing\)) Tj ET
+0.350 0.420 0.520 rg
+BT /F1 9.5 Tf 50 578 Td (I.K. Gujral Punjab Technical University \(IKGPTU\) - Jalandhar, Punjab) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 563 Td (Core Coursework: Data Structures & Algorithms \(C++\), Python Programming, Object-Oriented) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 549 Td (Programming, Database Management Systems, and Web Technologies.) Tj ET
+0.430 0.160 0.850 rg
+BT /F2 10.5 Tf 50 517 Td (INTERNSHIP EXPERIENCE) Tj ET
+0.9 w 0.820 0.850 0.900 RG 50 511 m 545 511 l S
+0.060 0.090 0.160 rg
+BT /F2 10.5 Tf 50 495 Td (Web Development Intern \(Virtual Internship - 4 Weeks\)) Tj ET
+0.030 0.570 0.700 rg
+BT /F2 9.5 Tf 412 495 Td (May 11 - June 10, 2026) Tj ET
+0.350 0.420 0.520 rg
+BT /F1 9.5 Tf 50 481 Td (Pinnacle Labs) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 466 Td (- Completed assigned frontend web development tasks and projects across a 4-week) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 452 Td (structured program.) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 438 Td (- Built responsive layouts using HTML and CSS while applying clean code organization and) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 424 Td (version control.) Tj ET
+0.430 0.160 0.850 rg
+BT /F2 10.5 Tf 50 392 Td (PROJECTS) Tj ET
+0.9 w 0.820 0.850 0.900 RG 50 386 m 545 386 l S
+0.060 0.090 0.160 rg
+BT /F2 10.2 Tf 50 370 Td (Luxury Restaurant Website  |  github.com/anmol2324/Restaurant-Website) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 356 Td (- Built a responsive dark-lounge restaurant web app featuring an AI Mood Concierge bot,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 342 Td (live pre-ordering cart, and virtual queue tokens using Next.js, TypeScript, and Tailwind) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 328 Td (CSS. Deployed live at restaurant-website-sage-mu.vercel.app.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 10.2 Tf 50 310 Td (Developer Portfolio Website  |  github.com/anmol2324/Portfolio-website) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 296 Td (- Built a multi-page portfolio with HTML5, CSS3, JavaScript, Vite multi-page bundling,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 282 Td (dark/light theme support, project filtering, localStorage bookmarks, and a Node.js) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 60 268 Td (serverless contact API. Live at portfolio-website-ten-lake-27.vercel.app.) Tj ET
+0.430 0.160 0.850 rg
+BT /F2 10.5 Tf 50 236 Td (TECHNICAL SKILLS) Tj ET
+0.9 w 0.820 0.850 0.900 RG 50 230 m 545 230 l S
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 50 214 Td (Languages: C++, Python, HTML5, CSS3, JavaScript \(project usage\)) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 9.8 Tf 50 200 Td (AI & Developer Tools: ChatGPT, Claude, Git, GitHub, Vite, Vercel Deployment) Tj ET
+0.430 0.160 0.850 rg
+BT /F2 10.5 Tf 50 168 Td (VERIFIED CERTIFICATE) Tj ET
+0.9 w 0.820 0.850 0.900 RG 50 162 m 545 162 l S
+0.060 0.090 0.160 rg
+BT /F2 10.2 Tf 50 146 Td (Certificate of Internship - Web Development \(Pinnacle Labs\)) Tj ET
+0.350 0.420 0.520 rg
+BT /F1 9.2 Tf 50 132 Td (Issued: June 17, 2026  |  Credential ID: PL/2026/MAYP7/172  |  Verify: pinnaclelabs.tech/verify) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5017
+%%EOF
