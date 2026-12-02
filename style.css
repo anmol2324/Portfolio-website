@@ -1307,6 +1307,113 @@ h1, h2, h3, h4, h5, h6 {
     flex-shrink: 0;
 }
 
+/* Certificate Preview & Lightbox */
+.cert-preview-trigger {
+    width: 100%;
+    margin-top: 1.1rem;
+    padding: 1rem 1.15rem;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(34, 211, 238, 0.07));
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    cursor: pointer;
+    text-align: left;
+    color: var(--text-primary);
+    transition: all var(--transition-fast);
+}
+
+.cert-preview-trigger:hover {
+    border-color: var(--emerald);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px -10px rgba(16, 185, 129, 0.35);
+}
+
+.cert-preview-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.cert-preview-thumb {
+    width: 52px;
+    height: 38px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #ecfdf5, #dbeafe);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    display: grid;
+    place-items: center;
+    color: #059669;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.cert-lightbox-dialog {
+    width: 100%;
+    max-width: 900px;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--bg-surface-solid);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.78);
+}
+
+.cert-lightbox-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.4rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.cert-lightbox-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.cert-lightbox-frame {
+    width: 100%;
+    height: min(68vh, 580px);
+    background: #0b1120;
+    border: none;
+}
+
+.cert-lightbox-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.cert-lightbox-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1rem 1.4rem;
+    border-top: 1px solid var(--border-subtle);
+}
+
+[data-theme="light"] .cert-lightbox-dialog {
+    background: #ffffff;
+    border-color: rgba(15, 23, 42, 0.14);
+}
+
+[data-theme="light"] .cert-lightbox-frame {
+    background: #f1f5f9;
+}
+
 /* --- CONTACT PAGE --- */
 .contact-grid {
     display: grid;

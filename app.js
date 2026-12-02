@@ -266,6 +266,61 @@ export function openProjectModal(id) {
   backdrop.classList.add('open');
 }
 
+function ensureCertificateLightbox() {
+  let backdrop = document.getElementById('certificateLightbox');
+  if (backdrop) return backdrop;
+
+  backdrop = document.createElement('div');
+  backdrop.id = 'certificateLightbox';
+  backdrop.className = 'modal-backdrop';
+  backdrop.setAttribute('role', 'dialog');
+  backdrop.setAttribute('aria-modal', 'true');
+  backdrop.setAttribute('aria-label', 'Pinnacle Labs Certificate of Internship');
+  backdrop.innerHTML = `
+    <div class="cert-lightbox-dialog">
+      <div class="cert-lightbox-header">
+        <div class="cert-lightbox-title-wrap">
+          <h3 style="font-size: 1.08rem;">Pinnacle Labs — Certificate of Internship</h3>
+          <span class="project-metric-pill" style="margin-bottom: 0;">ID: PL/2026/MAYP7/172</span>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="certLightboxClose" aria-label="Close certificate lightbox">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="cert-lightbox-frame">
+        <iframe src="/Pinnacle_Labs_Certificate.pdf#toolbar=0&navpanes=0&view=FitH" title="Pinnacle Labs Certificate of Internship"></iframe>
+      </div>
+      <div class="cert-lightbox-footer">
+        <span style="font-size: 0.84rem; color: var(--text-secondary);">
+          Web Development Virtual Internship · May 11 – June 10, 2026 · Issued June 17, 2026
+        </span>
+        <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;">
+          <a href="/Pinnacle_Labs_Certificate.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Open PDF</a>
+          <a href="/Pinnacle_Labs_Certificate.pdf" download="Pinnacle_Labs_Certificate.pdf" class="btn btn-secondary btn-sm">Download</a>
+          <a href="https://pinnaclelabs.tech/verify" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Verify Online</a>
+        </div>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(backdrop);
+
+  const close = () => backdrop.classList.remove('open');
+  backdrop.addEventListener('click', e => {
+    if (e.target === backdrop) close();
+  });
+  backdrop.querySelector('#certLightboxClose').addEventListener('click', close);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && backdrop.classList.contains('open')) close();
+  });
+
+  return backdrop;
+}
+
+export function openCertificateLightbox() {
+  const backdrop = ensureCertificateLightbox();
+  backdrop.classList.add('open');
+}
+
 function initHeaderAndNav() {
   const header = document.getElementById('mainHeader');
   const onScroll = () => {
@@ -577,6 +632,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const saveBtn = e.target.closest('[data-save-btn]');
     if (saveBtn) {
       toggleSaveProject(saveBtn.getAttribute('data-save-btn'));
+      return;
+    }
+    const certBtn = e.target.closest('[data-open-cert]');
+    if (certBtn) {
+      openCertificateLightbox();
       return;
     }
     const modalBtn = e.target.closest('[data-open-modal]');
