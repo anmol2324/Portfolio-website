@@ -344,6 +344,7 @@ function initHeaderAndNav() {
       navMenu.classList.toggle('open', open);
       backdrop.classList.toggle('open', open);
       menuToggle.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
     };
     menuToggle.addEventListener('click', () => setOpen(!navMenu.classList.contains('open')));
     backdrop.addEventListener('click', () => setOpen(false));
