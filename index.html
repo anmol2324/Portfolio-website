@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anmol's Portfolio - Creative Full Stack Developer, AI Engineer, and Designer. Discover modern web experiences, intelligent projects, and technical skills.">
+    <meta name="keywords" content="Anmol, Portfolio, Web Developer, Full Stack, AI Engineer, UI/UX Designer, Javascript, Python, React">
+    <meta name="author" content="Anmol">
+    <title>Anmol | Creative Developer & AI Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <a href="index.html" class="logo" id="headerLogo">Anmol</a>
+            <button class="mobile-nav-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active" id="navHome">Home</a></li>
+                <li><a href="projects.html" class="nav-link" id="navProjects">Projects</a></li>
+                <li><a href="resume.html" class="nav-link" id="navResume">Resume</a></li>
+                <li><a href="saved.html" class="nav-link" id="navSaved">Saved</a></li>
+                <li><a href="contact.html" class="nav-link" id="navContact">Contact</a></li>
+                <li class="nav-cta"><a href="contact.html" class="btn btn-primary" id="navCta">Hire Me</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="heroSection">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge" id="availabilityBadge">
+                        <span class="hero-badge-pulse"></span>
+                        Available for new opportunities
+                    </div>
+                    <h1 class="hero-title" id="heroTitle">
+                        Hey, I'm <span class="gradient-text">Anmol</span>
+                    </h1>
+                    <div class="hero-subtitle">
+                        I am a <span class="gradient-text" id="typingText">Creative Developer</span>
+                    </div>
+                    <p class="hero-desc" id="heroDescription">
+                        I build immersive, state-of-the-art web experiences and engineer intelligent systems. Combining design aesthetics with robust engineering to bring futuristic ideas to life.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="projects.html" class="btn btn-primary" id="heroBtnPrimary">
+                            View Work
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary" id="heroBtnSecondary">Let's Talk</a>
+                    </div>
+                </div>
+                <div class="hero-graphic">
+                    <div class="graphic-bg" id="heroGraphicBg"></div>
+                    <div class="glass-panel graphic-card" id="heroGraphicCard">
+                        <div class="graphic-img" id="heroAvatar">
+                            👨‍💻
+                        </div>
+                        <h2 class="graphic-name">Anmol</h2>
+                        <div class="graphic-title">Full Stack & AI Engineer</div>
+                        <div class="graphic-tags">
+                            <span class="graphic-tag">NodeJS</span>
+                            <span class="graphic-tag">Next.js</span>
+                            <span class="graphic-tag">Python</span>
+                            <span class="graphic-tag">Pytorch</span>
+                            <span class="graphic-tag">UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME & STATS SECTION -->
+    <section class="section" id="aboutSection">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-info" id="aboutInfo">
+                    <span class="accent-text">About Me</span>
+                    <h3>Engineering with Passion & Precision</h3>
+                    <p>
+                        I am a developer who thrives at the intersection of aesthetic design and complex logical reasoning. With experience building modern client-side architectures, server backends, and AI pipelines, I aim to create fast, scalable, and responsive platforms.
+                    </p>
+                    <p>
+                        Whether designing modern CSS micro-animations, writing RESTful/GraphQL APIs, or training deep learning models, my focus is always on visual polish, semantic accessibility, and clean developer experience.
+                    </p>
+                    <div class="about-stats" id="aboutStatsGrid">
+                        <div class="glass-panel stat-card">
+                            <div class="stat-num" id="statYears">3+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="glass-panel stat-card">
+                            <div class="stat-num" id="statProjects">20+</div>
+                            <div class="stat-label">Projects Built</div>
+                        </div>
+                        <div class="glass-panel stat-card">
+                            <div class="stat-num" id="statSatisfaction">99%</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <span class="accent-text">Core Stack</span>
+                    <h3 style="margin-bottom: 2rem;">Technologies I Master</h3>
+                    <div class="skills-grid" id="skillsGrid">
+                        <div class="glass-panel skill-card">
+                            <div class="skill-icon">🌐</div>
+                            <div class="skill-name">HTML/CSS/JS</div>
+                        </div>
+                        <div class="glass-panel skill-card">
+                            <div class="skill-icon">⚛️</div>
+                            <div class="skill-name">React / Next.js</div>
+                        </div>
+                        <div class="glass-panel skill-card">
+                            <div class="skill-icon">🟢</div>
+                            <div class="skill-name">Node.js</div>
+                        </div>
+                        <div class="glass-panel skill-card">
+                            <div class="skill-icon">🐍</div>
+                            <div class="skill-name">Python / AI</div>
+                        </div>
+                        <div class="glass-panel skill-card">
+                            <div class="skill-icon">🎨</div>
+                            <div class="skill-name">Figma / Design</div>
+                        </div>
+                        <div class="glass-panel skill-card">
+                            <div class="skill-icon">⚙️</div>
+                            <div class="skill-name">Git & DevOps</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section" id="featuredSection" style="background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="section-header">
+                <span class="accent-text">Highlights</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-desc">A selection of my recent works that combine clean code with elegant interface design.</p>
+            </div>
+            <div class="featured-grid" id="featuredGrid">
+                <!-- Project 1 -->
+                <div class="glass-panel project-card" id="project-1">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <circle cx="400" cy="225" r="180" stroke="url(#p1-grad)" stroke-width="2" opacity="0.3"/>
+                            <circle cx="400" cy="225" r="120" stroke="url(#p1-grad)" stroke-width="4" stroke-dasharray="10 5"/>
+                            <path d="M300 225H500M400 125V325" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="p1-grad" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#8b5cf6"/>
+                                    <stop offset="1" stop-color="#06b6d4"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="projects.html" class="btn btn-secondary">More Details</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">AI/ML</span>
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Next.js</span>
+                        </div>
+                        <h3 class="project-title">Synthetix AI</h3>
+                        <p class="project-desc">A deep learning platform that processes natural language commands to generate structured vector illustrations and templates instantly.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('1', 'Synthetix AI', 'AI/ML, Python, Next.js', 'A deep learning platform that processes natural language commands to generate structured vector illustrations.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-panel project-card" id="project-2">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <rect x="250" y="100" width="300" height="250" rx="10" stroke="url(#p2-grad)" stroke-width="2" opacity="0.4"/>
+                            <path d="M280 160H520M280 210H460M280 260H380" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="500" cy="270" r="30" fill="#06b6d4" opacity="0.8"/>
+                            <defs>
+                                <linearGradient id="p2-grad" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#06b6d4"/>
+                                    <stop offset="1" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="projects.html" class="btn btn-secondary">More Details</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Development</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">GraphQL</span>
+                        </div>
+                        <h3 class="project-title">Aether DB</h3>
+                        <p class="project-desc">A distributed, schema-less memory database featuring sub-millisecond response latency and full ACID transactions over WebSockets.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('2', 'Aether DB', 'Development, Node.js, GraphQL', 'A distributed, schema-less memory database featuring sub-millisecond response latency.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3.5rem;">
+                <a href="projects.html" class="btn btn-secondary" id="viewAllProjectsBtn">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="index.html" class="logo">Anmol</a>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">© 2026 Anmol. All rights reserved.</p>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTION SCRIPTS -->
+    <script>
+        // Header styling on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('mainHeader');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Nav Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        if (menuToggle && navMenu) {
+            menuToggle.addEventListener('click', () => {
+                navMenu.classList.toggle('open');
+            });
+            
+            // Close mobile menu when a link is clicked
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('open');
+                });
+            });
+        }
+
+        // Subtitle Typing Animation
+        const words = ["Creative Developer", "AI Engineer", "Problem Solver", "UI/UX Designer"];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typingSpeed = 100;
+        const erasingSpeed = 50;
+        const newWordDelay = 2000;
+        const typingSpan = document.getElementById('typingText');
+
+        function type() {
+            const currentWord = words[wordIndex];
+            if (isDeleting) {
+                typingSpan.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingSpan.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === currentWord.length) {
+                isDeleting = true;
+                setTimeout(type, newWordDelay);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                setTimeout(type, 500);
+            } else {
+                setTimeout(type, isDeleting ? erasingSpeed : typingSpeed);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            if (typingSpan) setTimeout(type, 1000);
+            renderSavedStates();
+        });
+
+        // Local Storage - Save Project logic
+        function toggleSaveProject(id, title, tags, desc) {
+            let savedProjects = JSON.parse(localStorage.getItem('savedProjects')) || [];
+            const index = savedProjects.findIndex(proj => proj.id === id);
+            const btn = document.querySelector(`#project-${id} .btn-save`);
+
+            if (index > -1) {
+                // Remove from bookmarks
+                savedProjects.splice(index, 1);
+                if (btn) btn.classList.remove('saved');
+            } else {
+                // Add to bookmarks
+                savedProjects.push({ id, title, tags, desc });
+                if (btn) btn.classList.add('saved');
+            }
+
+            localStorage.setItem('savedProjects', JSON.stringify(savedProjects));
+        }
+
+        function renderSavedStates() {
+            const savedProjects = JSON.parse(localStorage.getItem('savedProjects')) || [];
+            savedProjects.forEach(proj => {
+                const btn = document.querySelector(`#project-${proj.id} .btn-save`);
+                if (btn) btn.classList.add('saved');
+            });
+        }
+    </script>
+</body>
+</html>

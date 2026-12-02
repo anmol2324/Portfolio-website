@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Anmol - A showcase of full-stack development, AI engineering, and UI/UX design works. Explore source codes and demonstrations.">
+    <meta name="keywords" content="Anmol, Projects, Web Apps, AI Models, React Apps, Node Services">
+    <meta name="author" content="Anmol">
+    <title>Projects | Anmol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <a href="index.html" class="logo" id="headerLogo">Anmol</a>
+            <button class="mobile-nav-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" id="navHome">Home</a></li>
+                <li><a href="projects.html" class="nav-link active" id="navProjects">Projects</a></li>
+                <li><a href="resume.html" class="nav-link" id="navResume">Resume</a></li>
+                <li><a href="saved.html" class="nav-link" id="navSaved">Saved</a></li>
+                <li><a href="contact.html" class="nav-link" id="navContact">Contact</a></li>
+                <li class="nav-cta"><a href="contact.html" class="btn btn-primary" id="navCta">Hire Me</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- PROJECTS HERO -->
+    <section class="section" style="padding-top: calc(var(--nav-height) + 4rem); padding-bottom: 2rem;">
+        <div class="container">
+            <div class="section-header">
+                <span class="accent-text">Showcase</span>
+                <h1 class="section-title" id="pageTitle">My Projects</h1>
+                <p class="section-desc">A deep dive into platforms, systems, and creative prototypes I've designed and engineered.</p>
+            </div>
+            
+            <!-- Filters -->
+            <div class="filter-bar" id="filterBar">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ai">AI / ML</button>
+                <button class="filter-btn" data-filter="dev">Development</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1 (AI) -->
+                <div class="glass-panel project-card" data-category="ai" id="project-1">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <circle cx="400" cy="225" r="180" stroke="url(#p1-grad)" stroke-width="2" opacity="0.3"/>
+                            <circle cx="400" cy="225" r="120" stroke="url(#p1-grad)" stroke-width="4" stroke-dasharray="10 5"/>
+                            <path d="M300 225H500M400 125V325" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="p1-grad" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#8b5cf6"/>
+                                    <stop offset="1" stop-color="#06b6d4"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-secondary">Demo Link</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">AI/ML</span>
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Next.js</span>
+                        </div>
+                        <h3 class="project-title">Synthetix AI</h3>
+                        <p class="project-desc">A deep learning platform that processes natural language commands to generate structured vector illustrations and templates instantly.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('1', 'Synthetix AI', 'AI/ML, Python, Next.js', 'A deep learning platform that processes natural language commands to generate structured vector illustrations.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Development) -->
+                <div class="glass-panel project-card" data-category="dev" id="project-2">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <rect x="250" y="100" width="300" height="250" rx="10" stroke="url(#p2-grad)" stroke-width="2" opacity="0.4"/>
+                            <path d="M280 160H520M280 210H460M280 260H380" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="500" cy="270" r="30" fill="#06b6d4" opacity="0.8"/>
+                            <defs>
+                                <linearGradient id="p2-grad" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#06b6d4"/>
+                                    <stop offset="1" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-secondary">Demo Link</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Development</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">GraphQL</span>
+                        </div>
+                        <h3 class="project-title">Aether DB</h3>
+                        <p class="project-desc">A distributed, schema-less memory database featuring sub-millisecond response latency and full ACID transactions over WebSockets.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('2', 'Aether DB', 'Development, Node.js, GraphQL', 'A distributed, schema-less memory database featuring sub-millisecond response latency.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 (Design) -->
+                <div class="glass-panel project-card" data-category="design" id="project-3">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <rect x="200" y="100" width="400" height="250" rx="12" stroke="#8b5cf6" stroke-width="2" opacity="0.3"/>
+                            <rect x="230" y="130" width="340" height="190" rx="8" fill="#1e293b" opacity="0.6"/>
+                            <path d="M300 225H500M350 260H450" stroke="#06b6d4" stroke-width="4" stroke-linecap="round"/>
+                            <circle cx="400" cy="180" r="15" fill="#f43f5e"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-secondary">Demo Link</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Design</span>
+                            <span class="project-tag">Figma</span>
+                            <span class="project-tag">Tailwind</span>
+                        </div>
+                        <h3 class="project-title">Nova Design System</h3>
+                        <p class="project-desc">A beautiful design library built for web developers, featuring atomic design structure and responsive layout components.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('3', 'Nova Design System', 'Design, Figma, Tailwind', 'A beautiful design library built for web developers.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 (AI) -->
+                <div class="glass-panel project-card" data-category="ai" id="project-4">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <rect x="220" y="125" width="200" height="200" rx="10" stroke="#06b6d4" stroke-dasharray="8 4"/>
+                            <circle cx="500" cy="225" r="80" stroke="#8b5cf6" stroke-width="2"/>
+                            <path d="M470 200L530 250M530 200L470 250" stroke="#f43f5e" stroke-width="4"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-secondary">Demo Link</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">AI/ML</span>
+                            <span class="project-tag">PyTorch</span>
+                            <span class="project-tag">C++</span>
+                        </div>
+                        <h3 class="project-title">Cognitive Vision</h3>
+                        <p class="project-desc">Real-time spatial recognition software powered by custom CNN architecture, running efficiently on embedded CPU devices.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('4', 'Cognitive Vision', 'AI/ML, PyTorch, C++', 'Real-time spatial recognition software powered by custom CNN architecture.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 (Development) -->
+                <div class="glass-panel project-card" data-category="dev" id="project-5">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <rect x="250" y="150" width="300" height="150" rx="8" stroke="#8b5cf6" stroke-width="2"/>
+                            <path d="M300 200L350 250L450 170" stroke="#06b6d4" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-secondary">Demo Link</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Development</span>
+                            <span class="project-tag">Go</span>
+                            <span class="project-tag">Docker</span>
+                        </div>
+                        <h3 class="project-title">Vortex Web Server</h3>
+                        <p class="project-desc">A highly scalable web server with zero external dependencies, integrated reverse-proxy capabilities, and containerized profiles.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('5', 'Vortex Web Server', 'Development, Go, Docker', 'A highly scalable web server with zero external dependencies.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 (Design) -->
+                <div class="glass-panel project-card" data-category="design" id="project-6">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#0f172a"/>
+                            <rect x="200" y="100" width="400" height="250" rx="10" stroke="#06b6d4" stroke-width="2" opacity="0.3"/>
+                            <line x1="280" y1="160" x2="520" y2="160" stroke="#8b5cf6" stroke-width="4"/>
+                            <line x1="280" y1="210" x2="480" y2="210" stroke="#06b6d4" stroke-width="4"/>
+                            <line x1="280" y1="260" x2="440" y2="260" stroke="#8b5cf6" stroke-width="4"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-secondary">Demo Link</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Design</span>
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Canvas</span>
+                        </div>
+                        <h3 class="project-title">Zenith Editor</h3>
+                        <p class="project-desc">A browser-based markdown and graphics editor equipped with real-time markdown rendering and HTML5 Canvas overlays.</p>
+                        <div class="project-footer">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+                                GitHub
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <button class="btn-save" aria-label="Save project" onclick="toggleSaveProject('6', 'Zenith Editor', 'Design, React, Canvas', 'A browser-based markdown and graphics editor equipped with canvas overlays.')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="index.html" class="logo">Anmol</a>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--text-muted);">© 2026 Anmol. All rights reserved.</p>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon" aria-label="Twitter">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTION SCRIPTS -->
+    <script>
+        // Header styling on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('mainHeader');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Nav Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        if (menuToggle && navMenu) {
+            menuToggle.addEventListener('click', () => {
+                navMenu.classList.toggle('open');
+            });
+            
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('open');
+                });
+            });
+        }
+
+        // Filtering Logic
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filterValue === 'all' || category === filterValue) {
+                        card.style.display = 'flex';
+                        card.style.opacity = '0';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transition = 'opacity 0.4s ease';
+                        }, 50);
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Bookmark local storage functions
+        function toggleSaveProject(id, title, tags, desc) {
+            let savedProjects = JSON.parse(localStorage.getItem('savedProjects')) || [];
+            const index = savedProjects.findIndex(proj => proj.id === id);
+            const btn = document.querySelector(`#project-${id} .btn-save`);
+
+            if (index > -1) {
+                savedProjects.splice(index, 1);
+                if (btn) btn.classList.remove('saved');
+            } else {
+                savedProjects.push({ id, title, tags, desc });
+                if (btn) btn.classList.add('saved');
+            }
+
+            localStorage.setItem('savedProjects', JSON.stringify(savedProjects));
+        }
+
+        function renderSavedStates() {
+            const savedProjects = JSON.parse(localStorage.getItem('savedProjects')) || [];
+            savedProjects.forEach(proj => {
+                const btn = document.querySelector(`#project-${proj.id} .btn-save`);
+                if (btn) btn.classList.add('saved');
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', renderSavedStates);
+    </script>
+</body>
+</html>
