@@ -3,17 +3,17 @@
 export const PROJECTS = [
   {
     id: '1',
-    title: 'Luxury Restaurant Website',
+    title: 'Gourmet Haven — Restaurant Website',
     category: 'dev',
     categoryLabel: 'Web App',
     featured: true,
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'AI Bot'],
-    metric: 'Live on Vercel · AI Mood Concierge & Pre-Order Cart',
-    desc: 'Responsive dark-lounge restaurant website featuring an AI Mood Concierge bot, live pre-ordering cart, and virtual queue tokens.',
-    challenge: 'Designing a cohesive dark luxury interface that combines interactive dining recommendations, queue tokens, and live cart state.',
-    solution: 'Built with Next.js, TypeScript, and Tailwind CSS using modular UI components and responsive layouts deployed on Vercel.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'JavaScript'],
+    metric: 'Live on Vercel · Virtual Queuing & AI Mood Pre-Ordering',
+    desc: 'Fine dining restaurant web hub featuring virtual queuing, AI mood-based pre-ordering, interactive menu sections, and responsive dark-lounge styling.',
+    challenge: 'Designing a cohesive dark fine-dining interface that combines interactive AI mood pre-ordering, virtual queue booking, and responsive menu browsing.',
+    solution: 'Built with Next.js, TypeScript, JavaScript, and Tailwind CSS using modular UI components and deployed live on Vercel.',
     github: 'https://github.com/anmol2324/Restaurant-Website',
-    demo: 'https://restaurant-website-sage-mu.vercel.app',
+    demo: 'https://restaurant-website-yeah.vercel.app/',
     svg: `<svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect width="800" height="450" fill="#090E1A"/>
       <rect x="70" y="54" width="660" height="342" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
