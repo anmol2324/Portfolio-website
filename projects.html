@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects by Anmol - Interactive showcase of full-stack systems, AI/ML engineering, and design systems.">
-    <meta name="keywords" content="Anmol, Projects, Web Apps, AI Models, React Apps, Node Services">
-    <meta name="author" content="Anmol">
-    <title>Projects | Anmol</title>
+    <meta name="description" content="Projects by Anmol Kapil — Deployed web development projects including a Luxury Restaurant Website and Developer Portfolio.">
+    <meta name="keywords" content="Anmol Kapil, Projects, Restaurant Website, Portfolio Website, GitHub, Vercel">
+    <meta name="author" content="Anmol Kapil">
+    <title>Projects | Anmol Kapil</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -19,7 +19,7 @@
         <div class="container">
             <a href="index.html" class="logo" id="headerLogo">
                 <span class="logo-mark">A<span class="logo-dot">.</span></span>
-                <span>Anmol</span>
+                <span>Anmol Kapil</span>
             </a>
             <button class="mobile-nav-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -34,7 +34,7 @@
                 <li><a href="resume.html" class="nav-link" id="navResume">Resume</a></li>
                 <li><a href="saved.html" class="nav-link" id="navSaved">Saved <span class="nav-badge" data-saved-count>0</span></a></li>
                 <li><a href="contact.html" class="nav-link" id="navContact">Contact</a></li>
-                <li class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm" id="navCta">Hire Me</a></li>
+                <li class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm" id="navCta">Connect</a></li>
             </ul>
         </div>
     </header>
@@ -43,31 +43,152 @@
     <section class="section" style="padding-top: calc(var(--nav-height) + 4rem);">
         <div class="container">
             <div class="section-header">
-                <span class="eyebrow">Engineering Archive</span>
-                <h1 class="section-title" id="pageTitle">Projects &amp; Case Studies</h1>
-                <p class="section-desc">Explore platforms, distributed backends, AI engines, and design systems. Click any project to inspect its architecture.</p>
+                <span class="eyebrow">Shipped Work</span>
+                <h1 class="section-title" id="pageTitle">My Projects</h1>
+                <p class="section-desc">Real, deployed projects from my GitHub profile. Click Details on any card to inspect its scope or visit the live site.</p>
             </div>
 
             <!-- Toolbar: Filters & Search -->
             <div class="projects-toolbar">
                 <div class="filter-bar" id="filterBar">
                     <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
-                    <button type="button" class="filter-btn" data-filter="ai">AI / ML</button>
-                    <button type="button" class="filter-btn" data-filter="dev">Full Stack</button>
-                    <button type="button" class="filter-btn" data-filter="design">UI/UX Design</button>
+                    <button type="button" class="filter-btn" data-filter="dev">Web Apps</button>
+                    <button type="button" class="filter-btn" data-filter="design">HTML / CSS / JS</button>
                 </div>
                 <div class="search-box">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <circle cx="11" cy="11" r="8"></circle>
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
-                    <input type="search" id="projectSearch" class="search-input" placeholder="Search stack or title..." aria-label="Search projects">
+                    <input type="search" id="projectSearch" class="search-input" placeholder="Search title or stack..." aria-label="Search projects">
                 </div>
             </div>
 
-            <!-- Projects Grid -->
+            <!-- Projects Grid (Statically rendered for immediate visibility + SEO/accessibility) -->
             <div class="projects-grid" id="projectsGrid">
-                <!-- Populated dynamically by app.js -->
+                <!-- Project 1 -->
+                <article class="glass-panel project-card reveal" data-category="dev" data-project-id="1">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#090E1A"/>
+                            <rect x="70" y="54" width="660" height="342" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+                            <rect x="70" y="54" width="660" height="44" rx="16" fill="#131D33"/>
+                            <circle cx="102" cy="76" r="5" fill="#EF4444"/><circle cx="122" cy="76" r="5" fill="#F59E0B"/><circle cx="142" cy="76" r="5" fill="#10B981"/>
+                            <rect x="180" y="66" width="240" height="20" rx="6" fill="#1E293B"/>
+                            <rect x="104" y="124" width="356" height="236" rx="12" fill="#0B1120" stroke="#1E293B"/>
+                            <rect x="128" y="148" width="160" height="14" rx="4" fill="#F59E0B" opacity="0.9"/>
+                            <rect x="128" y="176" width="280" height="10" rx="4" fill="#334155"/>
+                            <rect x="128" y="198" width="240" height="10" rx="4" fill="#334155"/>
+                            <rect x="128" y="232" width="142" height="58" rx="8" fill="#131C31" stroke="#F59E0B" stroke-opacity="0.45"/>
+                            <rect x="286" y="232" width="142" height="58" rx="8" fill="#131C31" stroke="#22D3EE" stroke-opacity="0.4"/>
+                            <rect x="128" y="308" width="124" height="32" rx="8" fill="url(#pr1)"/>
+                            <rect x="484" y="124" width="212" height="236" rx="12" fill="#0B1120" stroke="#1E293B"/>
+                            <circle cx="590" cy="176" r="24" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-width="2"/>
+                            <rect x="510" y="220" width="160" height="34" rx="8" fill="#131C31" stroke="#8B5CF6" stroke-opacity="0.4"/>
+                            <rect x="510" y="268" width="160" height="34" rx="8" fill="#131C31" stroke="#22D3EE" stroke-opacity="0.4"/>
+                            <rect x="510" y="316" width="104" height="24" rx="6" fill="#10B981" fill-opacity="0.2"/>
+                            <defs><linearGradient id="pr1" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#F59E0B"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+                        </svg>
+                        <div class="project-overlay">
+                            <button type="button" class="btn btn-primary btn-sm" data-open-modal="1">Details</button>
+                            <a href="https://restaurant-website-sage-mu.vercel.app" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Live Site</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Next.js</span>
+                            <span class="project-tag">TypeScript</span>
+                            <span class="project-tag">Tailwind CSS</span>
+                            <span class="project-tag">AI Bot</span>
+                        </div>
+                        <h3 class="project-title">Luxury Restaurant Website</h3>
+                        <p class="project-desc">Responsive dark-lounge restaurant website featuring an AI Mood Concierge bot, live pre-ordering cart, and virtual queue tokens.</p>
+                        <div class="project-metric-pill">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                            Live on Vercel · AI Mood Concierge &amp; Pre-Order Cart
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-actions">
+                                <a href="https://restaurant-website-sage-mu.vercel.app" target="_blank" rel="noopener" class="project-link">
+                                    Live Demo
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                                <a href="https://github.com/anmol2324/Restaurant-Website" target="_blank" rel="noopener" class="project-link">
+                                    GitHub
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                            <button type="button" class="btn-save" data-save-btn="1" aria-label="Save Luxury Restaurant Website">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="glass-panel project-card reveal" data-category="design" data-project-id="2">
+                    <div class="project-img">
+                        <svg class="project-svg" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="800" height="450" fill="#090E1A"/>
+                            <rect x="88" y="64" width="624" height="322" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+                            <rect x="118" y="96" width="564" height="36" rx="8" fill="#131D33"/>
+                            <rect x="136" y="108" width="76" height="12" rx="4" fill="#8B5CF6"/>
+                            <rect x="468" y="108" width="44" height="10" rx="4" fill="#334155"/>
+                            <rect x="524" y="108" width="44" height="10" rx="4" fill="#334155"/>
+                            <rect x="580" y="108" width="44" height="10" rx="4" fill="#334155"/>
+                            <rect x="118" y="154" width="320" height="198" rx="12" fill="#0B1120" stroke="#1E293B"/>
+                            <rect x="142" y="182" width="190" height="18" rx="4" fill="#F8FAFC"/>
+                            <rect x="142" y="214" width="250" height="10" rx="4" fill="#475569"/>
+                            <rect x="142" y="236" width="220" height="10" rx="4" fill="#475569"/>
+                            <rect x="142" y="274" width="112" height="34" rx="8" fill="#8B5CF6"/>
+                            <rect x="268" y="274" width="102" height="34" rx="8" fill="#1E293B" stroke="#334155"/>
+                            <rect x="458" y="154" width="224" height="198" rx="12" fill="#0B1120" stroke="#8B5CF6" stroke-opacity="0.4"/>
+                            <rect x="484" y="182" width="52" height="52" rx="12" fill="#8B5CF6" fill-opacity="0.2" stroke="#22D3EE" stroke-width="2"/>
+                            <rect x="550" y="190" width="104" height="12" rx="4" fill="#F8FAFC"/>
+                            <rect x="550" y="212" width="84" height="9" rx="4" fill="#22D3EE"/>
+                            <rect x="484" y="258" width="80" height="26" rx="6" fill="#131C31"/>
+                            <rect x="574" y="258" width="80" height="26" rx="6" fill="#131C31"/>
+                            <rect x="484" y="298" width="170" height="26" rx="6" fill="#131C31"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <button type="button" class="btn btn-primary btn-sm" data-open-modal="2">Details</button>
+                            <a href="https://portfolio-website-ten-lake-27.vercel.app" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Live Site</a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML5</span>
+                            <span class="project-tag">CSS3</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">Vite</span>
+                        </div>
+                        <h3 class="project-title">Developer Portfolio Website</h3>
+                        <p class="project-desc">Personal multi-page portfolio featuring responsive Bento layouts, category filtering, case study modals, and localStorage project bookmarking.</p>
+                        <div class="project-metric-pill">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                            Live on Vercel · Multi-Page Build &amp; Bookmarks
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-actions">
+                                <a href="https://portfolio-website-ten-lake-27.vercel.app" target="_blank" rel="noopener" class="project-link">
+                                    Live Demo
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                                <a href="https://github.com/anmol2324/Portfolio-website" target="_blank" rel="noopener" class="project-link">
+                                    GitHub
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                            <button type="button" class="btn-save" data-save-btn="2" aria-label="Save Developer Portfolio Website">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
             </div>
 
             <!-- Empty Filter State -->
@@ -84,9 +205,9 @@
             <div>
                 <a href="index.html" class="logo">
                     <span class="logo-mark">A<span class="logo-dot">.</span></span>
-                    <span>Anmol</span>
+                    <span>Anmol Kapil</span>
                 </a>
-                <p style="margin-top: 0.5rem; font-size: 0.82rem; color: var(--text-muted);">© 2026 Anmol. Engineered with precision.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.82rem; color: var(--text-muted);">© 2026 Anmol Kapil · B.Tech CSE, IKGPTU Jalandhar.</p>
             </div>
             <div class="footer-links">
                 <a href="index.html">Home</a>
@@ -101,14 +222,14 @@
                         <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
                     </svg>
                 </a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/anmol-kapil-b14a24374" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                         <rect x="2" y="9" width="4" height="12"></rect>
                         <circle cx="4" cy="4" r="2"></circle>
                     </svg>
                 </a>
-                <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon" aria-label="Twitter">
+                <a href="https://x.com/lazyy_anmol" target="_blank" rel="noopener" class="social-icon" aria-label="X (Twitter)">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
                     </svg>
